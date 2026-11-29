@@ -4859,5 +4859,86 @@
   "legenda": "Páscoa vende produto que acaba rápido. Vitrine diária evita pedido sem estoque.\n\nSalve para as duas últimas semanas. Teste o SeparaGo grátis, link na bio.\n\n#mercadodebairro",
   "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/lt10/reel.mp4",
   "status": "pendente"
+ },
+ {
+  "id": "nv07-tv-paga",
+  "data": "2026-11-29",
+  "hora": "09:30",
+  "tipo": "video",
+  "legenda": "A TV do seu mercado pode ser só uma TV desligada, ou pode mostrar suas ofertas e ainda pagar a conta de luz com anúncio de fornecedor.\n\nNo SeparaGo a TV roda ofertas e anúncios e conta quantas vezes cada um passou. Link na bio para ver como funciona.\n\n@separa.go",
+  "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv07-tv-paga.mp4",
+  "status": "pendente"
+ },
+ {
+  "id": "nv03-margem",
+  "data": "2026-11-29",
+  "hora": "14:00",
+  "tipo": "video",
+  "legenda": "Vender muito não é ganhar dinheiro. Um produto com 20% de margem que gira todo dia pode render mais do que um de 50% parado na prateleira.\n\nNo SeparaGo você vê a margem de cada produto, em reais, e o preço certo para vender. Link na bio para ver a margem da sua loja.\n\n@separa.go",
+  "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv03-margem.mp4",
+  "status": "pendente"
+ },
+ {
+  "id": "nv10-confeitaria",
+  "data": "2026-11-29",
+  "hora": "19:30",
+  "tipo": "video",
+  "legenda": "47 mensagens para fechar um bolo: sabor, tamanho, data, sinal, endereço. A cliente some no meio da conversa e a encomenda se perde.\n\nNo SeparaGo ela escolhe o bolo por um link, marca o dia e paga o sinal no Pix. Link na bio para ver como funciona.\n\n@separa.go",
+  "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv10-confeitaria.mp4",
+  "status": "pendente"
+ },
+ {
+  "id": "nv02-lanchonete-cresce",
+  "data": "2026-11-30",
+  "hora": "09:30",
+  "tipo": "video",
+  "legenda": "Lanchonete que só sobrevive anota no papel e grita o nome do cliente. A que cresce tem QR na mesa, pedido direto na cozinha e sabe o lucro de cada lanche.\n\nNo SeparaGo você tem cardápio com QR, TV que chama a senha e ficha técnica. Link na bio para ver como funciona.\n\n@separa.go",
+  "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv02-lanchonete-cresce.mp4",
+  "status": "pendente"
+ },
+ {
+  "id": "nv09-ia-loja",
+  "data": "2026-11-30",
+  "hora": "14:00",
+  "tipo": "video",
+  "legenda": "E se você falasse com a sua loja como fala com um funcionário? Chegaram 24 caixas de leite, como foram as vendas, faz o fechamento.\n\nNo SeparaGo a IA entende, prepara e só muda algo depois que você confirmar. Link na bio para ver como funciona.\n\n@separa.go",
+  "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv09-ia-loja.mp4",
+  "status": "pendente"
+ },
+ {
+  "id": "nv06-fechamento",
+  "data": "2026-11-30",
+  "hora": "19:30",
+  "tipo": "video",
+  "legenda": "Fechar o caixa e a conta não bater: Pix, dinheiro, cartão, o que ficou para receber. Todo dono já passou por isso.\n\nNo SeparaGo o fechamento do dia sai pronto, separado por forma de pagamento. Link na bio para ver como funciona.\n\n@separa.go",
+  "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv06-fechamento.mp4",
+  "status": "pendente"
+ },
+ {
+  "id": "nv08-ta-pronto",
+  "data": "2026-12-01",
+  "hora": "09:30",
+  "tipo": "video",
+  "legenda": "Tá pronto? Tá pronto? Tá pronto? Cliente perguntando toda hora derruba o ritmo da cozinha e do balcão.\n\nNo SeparaGo o celular do cliente avisa quando o pedido fica pronto e a TV chama o número. Link na bio para ver como funciona.\n\n@separa.go",
+  "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv08-ta-pronto.mp4",
+  "status": "pendente"
+ },
+ {
+  "id": "nv05-ruptura",
+  "data": "2026-12-01",
+  "hora": "14:00",
+  "tipo": "video",
+  "legenda": "Produto que acaba na prateleira é venda perdida e cliente que não volta. Quando você descobre, o concorrente já vendeu.\n\nNo SeparaGo o estoque avisa antes de faltar e a loja online tira o item que esgotou. Link na bio para ver como funciona.\n\n@separa.go",
+  "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv05-ruptura.mp4",
+  "status": "pendente"
+ },
+ {
+  "id": "nv04-cem-reais",
+  "data": "2026-12-01",
+  "hora": "19:30",
+  "tipo": "video",
+  "legenda": "De cada R$ 100 que entram no caixa, quanto sobra de verdade depois da mercadoria, do aluguel, da equipe, da luz e dos impostos?\n\nO SeparaGo mostra o lucro real por produto e por dia, sem planilha. Link na bio para ver como funciona.\n\n@separa.go",
+  "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv04-cem-reais.mp4",
+  "status": "pendente"
  }
 ]
