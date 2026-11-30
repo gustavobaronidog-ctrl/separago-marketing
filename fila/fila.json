@@ -4940,7 +4940,9 @@
   "tipo": "video",
   "legenda": "Fechar o caixa e a conta não bater: Pix, dinheiro, cartão, o que ficou para receber. Todo dono já passou por isso.\n\nNo SeparaGo o fechamento do dia sai pronto, separado por forma de pagamento. Link na bio para ver como funciona.\n\n@separa.go",
   "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv06-fechamento.mp4",
-  "status": "pendente"
+  "status": "postado",
+  "post_id": "18142872247728853",
+  "postado_em": "2026-11-30T19:33:53.744289-03:00"
  },
  {
   "id": "nv08-ta-pronto",
