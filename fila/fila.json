@@ -4970,7 +4970,9 @@
   "tipo": "video",
   "legenda": "Produto que acaba na prateleira é venda perdida e cliente que não volta. Quando você descobre, o concorrente já vendeu.\n\nNo SeparaGo o estoque avisa antes de faltar e a loja online tira o item que esgotou. Link na bio para ver como funciona.\n\n@separa.go",
   "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv05-ruptura.mp4",
-  "status": "pendente"
+  "status": "postado",
+  "post_id": "18157650685531554",
+  "postado_em": "2026-12-01T14:04:31.197569-03:00"
  },
  {
   "id": "nv04-cem-reais",
