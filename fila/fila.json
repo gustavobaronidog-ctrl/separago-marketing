@@ -4985,9 +4985,10 @@
   "tipo": "video",
   "legenda": "De cada R$ 100 que entram no caixa, quanto sobra de verdade depois da mercadoria, do aluguel, da equipe, da luz e dos impostos?\n\nO SeparaGo mostra o lucro real por produto e por dia, sem planilha. Link na bio para ver como funciona.\n\n@separa.go",
   "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/dinamicos/nv04-cem-reais.mp4",
-  "status": "pendente",
-  "ultimo_erro": "container ERROR",
-  "tentativas": 1
+  "status": "postado",
+  "tentativas": 1,
+  "post_id": "18672116518010011",
+  "postado_em": "2026-12-01T19:34:39.383509-03:00"
  },
  {
   "id": "nv11-encarte",
