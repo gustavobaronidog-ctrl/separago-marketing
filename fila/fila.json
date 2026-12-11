@@ -2195,9 +2195,10 @@
   "tipo": "reel",
   "legenda": "Lanche errado custa o lanche e o cliente. 😬\n\nSalve e teste o SeparaGo grátis, link na bio.\n\n#separago #mercadinho #empreendedorismo #vendas",
   "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/n43/reel.mp4",
-  "status": "pendente",
-  "ultimo_erro": "{\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AYG-8gGf8Yq_YfF04_Daq5c\"}}",
-  "tentativas": 1
+  "status": "postado",
+  "tentativas": 1,
+  "post_id": "17994383562107193",
+  "postado_em": "2026-12-11T15:40:31.500798-03:00"
  },
  {
   "id": "c33-pizzaria-sexta",
