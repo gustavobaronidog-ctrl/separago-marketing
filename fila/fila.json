@@ -2166,9 +2166,9 @@
   "tipo": "reel",
   "legenda": "Combo família resolve a decisão do cliente. 👨‍👩‍👧\n\nSalve e teste o SeparaGo grátis, link na bio.\n\n#separago #lanchonete #pizzaria #delivery",
   "video_url": "https://raw.githubusercontent.com/gustavobaronidog-ctrl/separago-marketing/main/midia/n41/reel.mp4",
-  "status": "pendente",
-  "ultimo_erro": "{\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A8yibLFGf_U-om82rp8KOK2\"}}",
-  "tentativas": 4
+  "status": "falhou",
+  "ultimo_erro": "{\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AZOHwKD-j7hA6c5qiFc6vjK\"}}",
+  "tentativas": 5
  },
  {
   "id": "c50-natal-pedidos",
